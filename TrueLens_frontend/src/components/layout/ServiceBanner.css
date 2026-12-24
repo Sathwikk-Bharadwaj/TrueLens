@@ -1,0 +1,40 @@
+.service-banner {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.service-banner__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-6);
+  font-size: 0.8125rem;
+}
+
+.service-banner--connecting {
+  background: rgba(114, 119, 128, 0.1);
+  color: var(--text-muted);
+}
+
+.service-banner--unavailable {
+  background: rgba(255, 45, 149, 0.06);
+  color: var(--rose-light);
+}
+
+.service-banner__retry {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--rose-light);
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rose-dim);
+  transition: background var(--duration-fast) var(--ease-out);
+}
+.service-banner__retry:hover {
+  background: rgba(255, 45, 149, 0.1);
+}

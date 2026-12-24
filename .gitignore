@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.ipynb_checkpoints/
+
+# Node / Frontend build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+
+# Intermediate report extraction/rendering caches
+extracted_assets/
+rendered_pages/
+
+# Large model weights & archives (see TrueLens/.gitignore)
+*.pth
+*.pt
+*.zip

@@ -1,0 +1,100 @@
+.verdict-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-5);
+  border-radius: var(--radius-md);
+  border: 1px solid;
+}
+
+.verdict-badge--sm {
+  padding: var(--sp-1) var(--sp-3);
+  gap: var(--sp-2);
+}
+.verdict-badge--sm .verdict-badge__label {
+  font-size: 0.75rem;
+}
+.verdict-badge--sm .verdict-badge__icon {
+  width: 14px;
+  height: 14px;
+}
+.verdict-badge--sm .verdict-badge__subtitle {
+  display: none;
+}
+
+.verdict-badge--lg {
+  padding: var(--sp-5) var(--sp-8);
+  gap: var(--sp-4);
+}
+.verdict-badge--lg .verdict-badge__label {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.verdict-badge--lg .verdict-badge__icon {
+  width: 28px;
+  height: 28px;
+}
+
+.verdict-badge__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.verdict-badge__label {
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.verdict-badge__subtitle {
+  font-size: 0.75rem;
+  font-weight: 400;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+.verdict-badge__icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+/* Authentic */
+.verdict--authentic {
+  color: var(--cerulean-light);
+  border-color: rgba(0, 123, 167, 0.3);
+  background: rgba(0, 123, 167, 0.08);
+}
+
+/* Inconclusive */
+.verdict--inconclusive {
+  color: var(--text-secondary);
+  border-color: rgba(161, 166, 174, 0.3);
+  background: rgba(161, 166, 174, 0.06);
+}
+
+/* Deepfake */
+.verdict--deepfake {
+  color: var(--rose-light);
+  border-color: rgba(255, 45, 149, 0.3);
+  background: rgba(255, 45, 149, 0.08);
+}
+
+@media print {
+  .verdict--authentic {
+    color: #005a7a !important;
+    background: #edf8fc !important;
+    border-color: #007ba7 !important;
+  }
+  .verdict--inconclusive {
+    color: #333333 !important;
+    background: #f3f4f6 !important;
+    border-color: #999999 !important;
+  }
+  .verdict--deepfake {
+    color: #a8105b !important;
+    background: #fff0f7 !important;
+    border-color: #ff2d95 !important;
+  }
+}
